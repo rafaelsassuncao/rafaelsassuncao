@@ -40,47 +40,42 @@ I'm based in Porto Alegre, Brazil, and work as a sales representative at **Hoya 
 
 ## Projetos
 
-> O código destes projetos é privado. As imagens são genéricas e representam cada app.
+> O código destes projetos é privado. As telas são reais, com dados fictícios.
 
 <table>
   <tr>
     <td valign="middle" width="50%">
-      <a href="https://rafaelsassuncao.github.io/#projetos"><img src="assets/p-nexo.svg" alt="Nexo" width="100%" /></a>
+      <a href="https://rafaelsassuncao.github.io/#nexo"><img src="assets/nexo.jpg" alt="Nexo" width="100%" /></a>
     </td>
     <td valign="middle" width="50%">
       <h3>Nexo</h3>
-      <sub>Projeto principal · Em uso</sub><br /><br />
-      Ecossistema de apps da Shalom Church, com regras e código comuns. Criado por mim e pela equipe que coordeno.<br /><br />
+      <sub>Projeto principal · Em desenvolvimento</sub><br /><br />
+      Um sistema desenvolvido para uso da minha igreja, a Shalom Church, com vários aplicativos.<br /><br />
       <b>Módulos:</b> Portal, Discipulado, Agenda e Manual dos voluntários<br /><br />
       <code>JavaScript</code> <code>React</code> <code>Supabase</code> <code>Vercel</code>
     </td>
   </tr>
   <tr>
     <td valign="top" width="50%">
-      <a href="https://rafaelsassuncao.github.io/#projetos"><img src="assets/p-discipulado.svg" alt="Discipulado" width="100%" /></a>
+      <a href="https://rafaelsassuncao.github.io/#nexo"><img src="assets/discipulado.jpg" alt="Discipulado" width="100%" /></a>
       <h3>Discipulado</h3>
       <sub>Versão 4.0</sub><br /><br />
       Controle de presença e acompanhamento do discipulado, com níveis de acesso para líderes e administradores.<br /><br />
       <code>React</code> <code>Supabase</code> <code>Vercel</code>
     </td>
     <td valign="top" width="50%">
-      <a href="https://rafaelsassuncao.github.io/#projetos"><img src="assets/p-agenda.svg" alt="Agenda Shalom" width="100%" /></a>
-      <h3>Agenda Shalom</h3>
-      <sub>Arquivado, hoje faz parte do Nexo</sub><br /><br />
-      Reserva dos espaços da igreja em uma agenda única.<br /><br />
-      <code>JavaScript</code>
-    </td>
-  </tr>
-  <tr>
-    <td valign="top" width="50%">
-      <a href="https://rafaelsassuncao.github.io/#projetos"><img src="assets/p-vouchers.svg" alt="Meus vouchers" width="100%" /></a>
+      <a href="https://rafaelsassuncao.github.io/#vouchers"><img src="assets/vouchers.jpg" alt="Meus vouchers" width="100%" /></a>
       <h3>Meus vouchers</h3>
       <sub>Em uso pessoal</sub><br /><br />
       Controle pessoal dos vouchers HOYA da minha rotina comercial.<br /><br />
       <code>Next.js</code> <code>TypeScript</code> <code>Postgres</code> <code>Vercel</code>
     </td>
-    <td valign="top" width="50%">
-      <a href="https://rafaelsassuncao.github.io/#projetos"><img src="assets/p-farma.svg" alt="Farma" width="100%" /></a>
+  </tr>
+  <tr>
+    <td valign="middle" width="50%">
+      <a href="https://rafaelsassuncao.github.io/#farma"><img src="assets/farma.jpg" alt="Farma" width="100%" /></a>
+    </td>
+    <td valign="middle" width="50%">
       <h3>Farma</h3>
       <sub>Privado</sub><br /><br />
       Fechamento mensal da farmácia: metas, comissões e mensagens.<br /><br />
