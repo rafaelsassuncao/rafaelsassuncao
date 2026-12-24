@@ -82,6 +82,18 @@ I'm based in Porto Alegre, Brazil, and work as a sales representative at **Hoya 
       <code>Next.js</code> <code>TypeScript</code> <code>Postgres</code>
     </td>
   </tr>
+  <tr>
+    <td valign="middle" width="50%">
+      <h3>Rumo Certo</h3>
+      <sub>Público · demonstração com dados fictícios</sub><br /><br />
+      Planejador de viagem: pendências, custos em real e euro e reserva. Feito com auxílio de IA.<br /><br />
+      <code>HTML</code> <code>CSS</code> <code>JavaScript</code><br /><br />
+      <a href="https://rafaelsassuncao.github.io/rumo-certo/"><b>Testar</b></a> · <a href="https://github.com/rafaelsassuncao/rafaelsassuncao.github.io/tree/main/rumo-certo">Ver código</a>
+    </td>
+    <td valign="middle" width="50%">
+      <a href="https://rafaelsassuncao.github.io/rumo-certo/"><img src="assets/rumo-certo.jpg" alt="Rumo Certo" width="100%" /></a>
+    </td>
+  </tr>
 </table>
 
 ## Como eu trabalho
