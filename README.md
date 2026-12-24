@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://rafaelsassuncao.github.io"><img src="assets/banner.svg" alt="Rafael Assunção, desenvolvedor de sistemas. Sistemas web e automações que simplificam processos." width="100%" /></a>
+  <a href="https://rafaelsassuncao.github.io"><img src="assets/banner.svg" alt="Rafael Assunção, suporte e sistemas. Entendo o cliente e resolvo com tecnologia." width="100%" /></a>
 </p>
 
 <p align="center">
@@ -10,16 +10,18 @@
 
 Sou de Porto Alegre e trabalho como representante comercial na **Hoya Vision Care**. Sou formado em **Análise e Desenvolvimento de Sistemas** e estagiei no CRECI-RS com PHP, MySQL e Bootstrap, em levantamento de requisitos, testes e documentação.
 
-Nunca larguei a programação. Crio aplicativos para facilitar a minha rotina de vendas e estou à frente da TI da **Shalom Church**, minha igreja, onde construo o Nexo e coordeno a equipe que ajuda. Aprendo construindo.
+Estou à frente da TI da **Shalom Church**, minha igreja, onde coordeno a equipe do Nexo. Também crio aplicativos para a minha rotina de vendas. Meus projetos são desenvolvidos **com auxílio de IA**: meu forte é entender a necessidade, orientar a construção e testar no uso real.
+
+**Área de interesse:** suporte a sistemas e usuários.
 
 <details>
 <summary>Read in English</summary>
 
-I'm based in Porto Alegre, Brazil, and work as a sales representative at **Hoya Vision Care**. I hold a degree in Systems Analysis and Development and previously interned at CRECI-RS with PHP, MySQL and Bootstrap. I keep building apps for my daily routine and lead IT at my church, where I build Nexo and coordinate the team that helps.
+I'm based in Porto Alegre, Brazil, and work as a sales representative at **Hoya Vision Care**. I hold a degree in Systems Analysis and Development and previously interned at CRECI-RS with PHP, MySQL and Bootstrap. I lead IT at my church, where I coordinate the Nexo team, and I build apps for my sales routine with the help of AI. I am interested in systems and user support.
 
 </details>
 
-## Tecnologias
+## Tecnologias presentes nos meus projetos
 
 <table align="center">
   <tr>
@@ -100,7 +102,7 @@ I'm based in Porto Alegre, Brazil, and work as a sales representative at **Hoya 
 
 1. **Entendo o problema.** Ouço quem vai usar.
 2. **Planejo.** Defino o essencial primeiro.
-3. **Desenvolvo e testo.** Construo e testo no uso real.
+3. **Construo e testo.** Desenvolvo com auxílio de IA e testo no uso real.
 4. **Evoluo.** Melhoro com o uso do dia a dia.
 
 ## Contato
